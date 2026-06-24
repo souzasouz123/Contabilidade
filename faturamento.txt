@@ -1,0 +1,4 @@
+Tipo,Descricao,Valor
+Faturamento,Serviço eletricos, mas compras de fios.,1500.00
+Faturamento,Vendas de fios,5.00
+Faturamento,Vendas de fios,500.00
